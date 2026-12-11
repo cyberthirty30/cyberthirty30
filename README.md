@@ -1,6 +1,6 @@
 <p align="center"> 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=435&lines=Audio+Engineer;3D+Designer;Software+Developer;Cyber+Security+Enthusiast;Music+Producer;Programmer;UX+Designer;Security+Researcher;" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=435&lines=Audio+Engineer;3D+Designer;Businessman;Developer;Record+Executive;UI+Designer;" alt="Typing SVG" />
   </a>
   <br>
   <a href="https://cyberthirty30.github.io" target="_blank" rel="noopener noreferrer">
@@ -12,17 +12,16 @@
 
 </p>
 
-
+<div align="center">
+  
 ## 💫 About Me
 
-- 😎
-  - ⚡ Constantly learning
-
-- ⚡ Skills
-  - 💻 🎨 🛡️ 
+😎 🎵 ⚡ 💻 🎨 🛡️ 📆
 
 
 ## 🌐 Profiles
+
+</div>
 
 <div align="center">
   <img src="https://tryhackme-badges.s3.amazonaws.com/cyber30.png" alt="TryHackMe Badge" width="329" height="88" /> 
