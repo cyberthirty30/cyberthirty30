@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm CyberThirty30 👋
+# Hi, I'm Cyber30 👋
 
 **Audio Engineer · 3D Designer · Developer · UI Designer**
 
