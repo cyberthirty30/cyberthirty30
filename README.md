@@ -1,6 +1,6 @@
 <p align="center"> 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=435&lines=Audio+Engineer;3D+Designer;Businessman;Developer;Record+Executive;UI+Designer;" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=435&lines=Audio+Engineer;3D+Designer;Developer;Record+Executive;UI+Designer;" alt="Typing SVG" />
   </a>
   <br>
   <a href="https://cyberthirty30.github.io" target="_blank" rel="noopener noreferrer">
