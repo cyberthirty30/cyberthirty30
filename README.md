@@ -16,14 +16,8 @@
 
 </div>
 
-## About Me
 
-I build practical tools and creative projects across security, software development, audio, and digital design.
-
-- 🔧 Developing audio plugins and developer utilities
-- 🛡️ Creating tools for CTF and Linux system challenges
-- 🎨 Working with 3D design and user interfaces
-- 🎵 Combining technical engineering with creative audio workflows
+ 
 
 ## Featured Projects
 
